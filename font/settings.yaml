@@ -1,0 +1,37 @@
+# Hygir settings. Change a number, then rebuild:
+#   uv run python -m font.hygir_font               the font (hygir.ttf)
+#   uv run python -m font.make_blank_letter --fill the sheet to trace over
+#   uv run python -m font.make_blank_letter        the empty practice sheet
+#   uv run python -m font.compare_fonts            Hygir next to other fonts
+#
+# Heights are in units: 1 unit = the depth of the descender as first drawn.
+
+lean_degrees: 12      # tilt of every stroke; 0 = upright (your tracing: about 18)
+
+lines:
+  alpha:              # main lines, height from the baseline
+    3: 3              # ascender, capital height
+    2: 2              # crossbars of Ե ե Է է
+    1: 1.5            # x-height, lowercase top
+    0: 0              # baseline (always 0)
+    4: -1             # descender
+  offset: 0.3         # beta = alpha + offset, gamma = alpha - offset
+  beta: [0, 4]        # which beta lines to draw on the sheets
+  gamma: [1, 3]       # which gamma lines to draw on the sheets
+
+letter_width:         # distance between two stems; wide letters (ա, տ...) take two
+  lowercase: 0.6
+  capital: 1.0
+
+pen: 0.13             # stroke thickness
+letter_spacing: 0.14  # space on each side of a letter
+tail_gap: 0.6         # a letter may slide over its neighbor's tail or loop below the
+                      # line, but stays this far from the neighbor itself
+word_space: 1.1       # width of a space
+
+sheet:                # printed sheets, in mm
+  unit: 6.25          # size of 1 unit on paper
+  columns: 5          # letter pairs in a row
+  row_gap: 3
+  margin: 15
+  paper: letter       # letter or a4

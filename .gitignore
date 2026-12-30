@@ -1,1 +1,10 @@
 __pycache__/
+.venv/
+
+# Local font builds and design proofs
+/hygir.ttf
+/blank-letter.pdf
+/filled-letter.pdf
+/compare.pdf
+/retry-letters.pdf
+/strokes.pdf
