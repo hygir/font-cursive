@@ -1,0 +1,5 @@
+# Use the same GitHub SSH alias as .claude/settings.json.
+[shell_environment_policy.set]
+GIT_CONFIG_COUNT = "1"
+GIT_CONFIG_KEY_0 = "url.git@github-bot:.insteadOf"
+GIT_CONFIG_VALUE_0 = "git@github.com:"
