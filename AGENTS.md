@@ -10,3 +10,7 @@
 ## Strokes
 
 - Before changing letter shapes, read [STROKES.md](STROKES.md): sources, shared strokes and the decisions so far.
+
+## Commits
+
+- Do not add a `Co-Authored-By` line for small changes. It is only for big, complex work, and even then ask before adding it.
